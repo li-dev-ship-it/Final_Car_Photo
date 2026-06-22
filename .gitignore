@@ -1,0 +1,31 @@
+# Build output
+project/out/
+
+# CMake cache
+CMakeCache.txt
+cmake-build-*
+
+# Object files
+*.o
+*.obj
+
+# Compiled binaries
+project/out/project
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Python
+__pycache__/
+*.pyc
+tools/photos/
+
+# Temp
+*.swp
+*.swo
+*~
